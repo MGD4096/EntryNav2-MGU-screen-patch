@@ -17,6 +17,9 @@ Puts together everything that works in the car (F44, EntryNav2 Alpine FR21.0, so
 
 The package contains no BMW files, only the changed bytes (`*.patch`). The installer patches the files that are already on the unit and checks their MD5 sums before and after.
 
+## Known issue
+> -CarPlay has not been tested; it likely does not display in full screen
+
 ## Installation
 
 On the PC, in the project folder:
