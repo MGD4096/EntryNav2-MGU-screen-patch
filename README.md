@@ -1,5 +1,7 @@
 # MguDisplay - one installer for the MGU 10.25" display on EntryNav2
 
+>File available after opening an issue with a request.
+
 > **Warning: you use this at your own risk.** MguDisplay changes system files of the head unit. A mistake, another software version or a power loss during installation can leave the unit without a picture or not working at all.
 > The author gives no warranty and is not liable for any damage to the unit, the display or the car, or for any other consequences. Do not rely on the rear camera or its guide lines until you have checked them yourself.
 > This project is not affiliated with or endorsed by BMW.
