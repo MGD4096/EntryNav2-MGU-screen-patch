@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 MguDisplay author
+Required Notice: Copyright (c) 2026 MGD4096
 
 # PolyForm Noncommercial License 1.0.0
 
